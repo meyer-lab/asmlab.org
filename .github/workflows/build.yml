@@ -70,7 +70,12 @@ jobs:
           path: ${{ runner.temp }}/artifact.tar
           retention-days: 7
           if-no-files-found: error
+
+  deploy:
+    needs: hugo
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
       - name: Deploy to GitHub Pages
-        if: github.ref == 'refs/heads/main'
         id: deployment
         uses: actions/deploy-pages@v5
