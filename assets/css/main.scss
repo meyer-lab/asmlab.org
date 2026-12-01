@@ -198,8 +198,8 @@ footer {
 }
 
 .top-navbar {
-  margin-bottom: 40px;
-  height: 110px;
+  margin-bottom: 20px;
+  min-height: 90px;
 
   a {
     display: inline-block;
@@ -335,7 +335,8 @@ dl,
 /*============================================================================*/
 @media screen and (max-width: 767px) {
   .top-navbar {
-    height: 50px;
+    height: auto;
+    min-height: 0;
     text-align: center;
     margin-top: 20px;
 
