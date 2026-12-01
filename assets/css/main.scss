@@ -294,6 +294,14 @@ dl,
   background-repeat: no-repeat;
 }
 
+.home-logo {
+  display: block;
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 1em; // centered; use `margin: 0 0 1em` to left-align
+}
+
 /*============================================================================*/
 
 .pub-search {
