@@ -28,12 +28,23 @@ jobs:
       - name: Run Typst
         run: typst compile --root . _CV/CV.typ static/public/CV.pdf
 
+      # fulltext/ is regenerated from data/JATS only when the XML or the
+      # extraction script changes; otherwise it is restored from cache.
+      - name: Restore publication full text
+        id: fulltext-cache
+        uses: actions/cache@v6
+        with:
+          path: fulltext
+          key: fulltext-${{ hashFiles('data/JATS/*.xml', 'scripts/extract_fulltext.py') }}
+
       - name: Install pandoc
+        if: steps.fulltext-cache.outputs.cache-hit != 'true'
         uses: pandoc/actions/setup@v1
         with:
           version: 3.14
 
       - name: Extract publication full text
+        if: steps.fulltext-cache.outputs.cache-hit != 'true'
         run: python3 scripts/extract_fulltext.py
 
       - name: Build Hugo
