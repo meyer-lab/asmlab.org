@@ -544,7 +544,7 @@
   position: M.S. Student
   degrees:
     - B.S., Computational Biology, University of California, Los Angeles
-  keywords: computational
+  keywords: computational, tensors, scRNAseq
   description: Anish is a master's student in data science in biomedicine who joined the lab in Fall 2025. His research interests include developing computational methods to better study and derive insights from biological and healthcare data. Outside of the lab, he enjoys skiing, hiking, and sightseeing.
   joined: 2025
   photo: apatel.webp
