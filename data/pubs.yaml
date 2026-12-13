@@ -2012,18 +2012,18 @@ references:
         given: Ali
       - family: Hasang
         given: Wina
-      - family: Ortega Prajares
+      - family: Ortega Pajares
         given: Amaya
       - family: Feleke
-        given: Daniel
+        given: Daniel Getacher
       - family: Manning
         given: Laurens
       - family: Davis
         given: Timothy M.E.
       - family: Mueller
         given: Ivo
-      - family: Williams
-        given: Oscar
+      - family: Lloyd Williams
+        given: Oscar H.
       - family: Rajasekhar
         given: Megha
       - family: Simpson
@@ -2062,13 +2062,16 @@ references:
         given: Elizabeth H.
       - family: Rogerson
         given: Stephen J.
-    container-title: Submitted
+    container-title: Research Square [Preprint]
+    doi: 10.21203/rs.3.rs-11383498/v1
     id: Walker2026
-    issued: 2026-08
+    issued: 2026-11
     keyword: malaria, antibodies, Fc receptors, systems serology
     title: Antibodies against Plasmodium falciparum erythrocyte membrane
-        protein-1 that correlate with protection from severe malaria
+        protein-1 that correlate with protection from severe malaria in
+        children
     type: article-journal
+    url: https://doi.org/10.21203/rs.3.rs-11383498/v1
   - author:
       - family: Luo
         given: Elizabeth
