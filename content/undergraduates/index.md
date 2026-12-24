@@ -10,7 +10,7 @@ Instead of an application form, we ask you to try a small piece of research. Thi
 
 ### 1. Visit a lab meeting
 
-Come to any meeting on our [lab meeting calendar](https://calendar.google.com/calendar/embed?src=c_24672d086d3802c3bc8f734c97ffe9e23b614b00ed4c430cc4a60c3fb2e6d150%40group.calendar.google.com&ctz=America%2FLos_Angeles). Each entry lists the time, room, and presenting group, or "pod"; the [handbook](https://meyer-lab.github.io/lab-internals/lab-culture/lab-meeting/) explains what each pod works on. You don't need to ask first. Say hello, listen, and ask a question if you have one. You aren't expected to follow everything.
+Come to any meeting that isn't marked closed on our [lab meeting calendar](https://calendar.google.com/calendar/embed?src=c_24672d086d3802c3bc8f734c97ffe9e23b614b00ed4c430cc4a60c3fb2e6d150%40group.calendar.google.com&ctz=America%2FLos_Angeles). Each entry lists the time, room, and presenting group, or "pod"; the [handbook](https://meyer-lab.github.io/lab-internals/lab-culture/lab-meeting/) explains what each pod works on. You don't need to ask first. Say hello, listen, and ask a question if you have one. You aren't expected to follow everything.
 
 If your classes or job conflict with our meetings, or none are coming up, start with step 2.
 
