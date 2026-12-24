@@ -8,7 +8,7 @@ We welcome applications from qualified candidates at all levels. To ensure that 
 
 ## Operations
 
-[Our lab manual](https://docs.google.com/document/d/15Mbt8XmpchBY0foGIMyLk0-I3OKYF1tK7XOmuWQhk3o/edit?usp=sharing) contains instructions for getting started in the lab, expectations for members, and other resources such as protocols. [The lab meeting schedule](https://ucla.box.com/s/fhtn0311b1qmw0l73qz3ccbaacq22cqj) can be edited in lab's shared Box folder.
+[Our lab handbook](https://meyer-lab.github.io/lab-internals/) contains instructions for getting started in the lab, expectations for members, and other resources such as protocols. It also describes [how lab meeting works, with the quarterly schedule](https://meyer-lab.github.io/lab-internals/lab-culture/lab-meeting/).
 
 <br />
 
