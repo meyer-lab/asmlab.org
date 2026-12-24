@@ -4,7 +4,9 @@ title: Contact/Operations
 
 ## Opportunities
 
-We welcome applications from qualified candidates at all levels. To ensure that we get to know you, [we have created a form with a few simple questions](https://forms.gle/JLt7gtaPHywepNvD8). Please note that we are unable to respond to individual email inquiries about positions.
+**Undergraduates:** We don't use an application form. See [how to get involved in undergraduate research](/undergraduates/), which you can start at any time.
+
+**Master's and Ph.D. students:** To ensure that we get to know you, [we have created a form with a few simple questions](https://forms.gle/JLt7gtaPHywepNvD8). Please note that we are unable to respond to individual email inquiries about positions.
 
 ## Operations
 
