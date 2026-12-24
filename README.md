@@ -31,7 +31,7 @@ The project follows the standard Hugo directory structure:
     - `content/news/`: News articles and updates.
     - `content/publications/`: Lists of research publications.
     - `content/research/`: Information about various research areas.
-    - `content/team/`: Information about lab members.
+    - `content/team/`: The team page. Lab members are listed in `data/team.yml`.
     - `content/contact/`: Contact information and forms.
 - `layouts/`: Contains the HTML templates used to render the content.
     - `layouts/_default/`: Default templates for pages and lists.
@@ -51,7 +51,7 @@ The project follows the standard Hugo directory structure:
 Most of the website's content is written in Markdown and located in the `content/` directory.
 
 - **To add a news item**: Create a new `.md` file in `content/news/`.
-- **To update team members**: Edit the files in `content/team/` or update the corresponding entries in `content/team/index.md`.
+- **To update team members**: Edit the entries in `data/team.yml`.
 - **To add research info**: Create or edit Markdown files in `content/research/`.
 
 ### Changing the Design and Layout
