@@ -64,6 +64,18 @@
 # - Jalissa Emmens (Bruins in Genomics Summer Research Program)
 # - Hamza Ahmed (Bruins in Genomics Summer Research Program)
 
+- name: Jade Finley
+  position: CDU/UCLA Cancer Research Training Program
+  joined: 2026
+  left: 2026
+  keywords:
+
+- name: Mia Stewart
+  position: Amgen Scholar
+  joined: 2026
+  left: 2026
+  keywords:
+
 - name: Salina Adhanom
   position: Bruins in Genomics Summer Research Program
   joined: 2024
@@ -140,7 +152,7 @@
   position: Ph.D. Student
   postposition: Scientist, Calico Life Sciences
   joined: 2018
-  left: 2020
+  left: 2023
   keywords: cancer, computational, wet lab, signaling
   awards:
     - JCCC Fellowship
@@ -553,12 +565,12 @@
 - name: Nathaniel Thomas
   position: Undergraduate Researcher
   keywords: computational, tensors
-  description: Nathaniel is an undergraduate student majoring in Computer Science who joined the lab in the summer of 2023. His research interests include applying computational methods to further understand biological and chemical systems. In his free time, he enjoys playing pop songs on the piano, trying new foods, and keeping up with the latest TV shows.
+  description: Nathaniel majored in Computer Science and joined the lab in the summer of 2023. His research interests include applying computational methods to further understand biological and chemical systems. In his free time, he enjoys playing pop songs on the piano, trying new foods, and keeping up with the latest TV shows.
   awards:
     - 2025 UCLA Samueli Engineering Summer Undergraduate Research Program Scholar
   joined: 2023
   photo: nthomas.webp
-  current: True
+  left: 2026
 
 - name: Sebastian Seljak
   position: Undergraduate Researcher
