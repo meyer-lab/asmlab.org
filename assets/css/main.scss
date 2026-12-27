@@ -366,3 +366,6 @@ dl,
     background-position: center center;
   }
 }
+
+/* Last, so it overrides the light rules above */
+@import "dark";
