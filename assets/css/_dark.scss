@@ -1,0 +1,108 @@
+/* Dark theme, following the system setting. Screen only, so printing stays light. */
+
+$dark-background: #121212;
+$dark-surface: #1e1e1e;
+$dark-text: #e4e4e4;
+$dark-muted: #aaa;
+$dark-border: #444;
+$dark-link: #6cb8f0;
+$dark-link-hover: #a8d6f7;
+/* Backing for artwork drawn with black lines, which would otherwise vanish */
+$artwork-panel: #fbfbfb;
+
+@media screen and (prefers-color-scheme: dark) {
+  body {
+    background-color: $dark-background;
+    color: $dark-text;
+    border-top-color: $dark-text;
+  }
+
+  .azul a,
+  .abstract-toggle {
+    color: $dark-link;
+
+    &:hover {
+      color: $dark-link-hover;
+    }
+  }
+
+  .top-navbar a {
+    color: $dark-text;
+    border-bottom-color: $dark-muted;
+
+    &:hover,
+    &.current-page {
+      color: $dark-background;
+    }
+
+    &:hover,
+    &.current-page {
+      background-color: $dark-text;
+    }
+  }
+
+  .single time {
+    color: $dark-muted;
+  }
+
+  .home-logo,
+  article img[src$=".svg"] {
+    background-color: $artwork-panel;
+    border-radius: 12px;
+    padding: 12px;
+  }
+
+  blockquote,
+  .bundle {
+    border-color: $dark-border;
+  }
+
+  hr {
+    filter: invert(1);
+  }
+
+  p code {
+    background-color: $dark-surface;
+    border-color: $dark-border;
+  }
+
+  table {
+    &, td, th {
+      border-color: $dark-border;
+    }
+
+    thead {
+      background-color: $dark-surface;
+    }
+  }
+
+  .pub-search #pub-search-input {
+    background-color: $dark-surface;
+    border-color: $dark-border;
+    color: $dark-text;
+
+    &:focus {
+      border-color: $dark-link;
+    }
+  }
+
+  /* Pagefind search results */
+  #pub-search-results {
+    --pagefind-ui-primary: #{$dark-link};
+    --pagefind-ui-text: #{$dark-text};
+    --pagefind-ui-background: #{$dark-background};
+    --pagefind-ui-border: #{$dark-border};
+    --pagefind-ui-tag: #{$dark-surface};
+  }
+
+  /* The team page styles these inline, so outrank its ID selector */
+  html #alumni-filter-buttons .filter-btn {
+    background-color: $dark-surface;
+    border-color: $dark-border;
+    color: $dark-text;
+
+    &.active {
+      background-color: $dark-border;
+    }
+  }
+}
